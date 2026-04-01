@@ -11,7 +11,7 @@ T1001/유지호/A1/2/12000.0/M
 T1002/한예린/R1/3/14000.0/D
 T1003/송민준/H1/1/15000.0/N
 */
-
+ 
 interface Ipo {
 	void input();
 	void process();
